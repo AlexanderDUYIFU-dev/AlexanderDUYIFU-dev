@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="38" viewBox="0 0 400 38" role="img" aria-labelledby="title">
+  <title id="title">From speech signals to AI systems.</title>
+  <style>
+    .reveal {
+      animation: type 1.65s steps(34, end) both;
+    }
+
+    @keyframes type {
+      from { transform: scaleX(0); }
+      to { transform: scaleX(1); }
+    }
+
+    @media (prefers-color-scheme: dark) {
+      .panel { fill: #161b22; stroke: #30363d; }
+      .prompt { fill: #f7b675; }
+      .message { fill: #e6edf3; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .reveal { animation: none; }
+    }
+  </style>
+  <defs>
+    <clipPath id="typing-window">
+      <rect class="reveal" x="0" y="0" width="342" height="38"/>
+    </clipPath>
+  </defs>
+  <rect class="panel" x="0.5" y="0.5" width="399" height="37" rx="6" fill="#f6f8fa" stroke="#d0d7de"/>
+  <g font-family="Consolas, 'Liberation Mono', monospace" font-size="17">
+    <text class="prompt" x="13" y="25" fill="#8a451b" font-weight="700">&gt;</text>
+    <g transform="translate(37 0)" clip-path="url(#typing-window)">
+      <text class="message" x="0" y="25" fill="#24292f" textLength="337" lengthAdjust="spacingAndGlyphs">From speech signals to AI systems.</text>
+    </g>
+  </g>
+</svg>
