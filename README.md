@@ -2,11 +2,18 @@
 
 ![From speech signals to AI systems.](./assets/intro.svg)
 
-`Communication Engineering` `Multimodal AI` `Speech & Audio`
+`Communication Engineering` `Speech & Audio` `Multimodal AI`
 
-[Current focus](#current-focus) · [Engineering journey](#engineering-journey)
+<samp><a href="https://github.com/AlexanderDUYIFU-dev/Edge-Sound-Lab/blob/main/TESTING.md">Audio experiments</a> · <a href="https://github.com/AlexanderDUYIFU-dev/Repo-Lens/blob/main/ARCHITECTURE.md">Agent design</a> · <a href="https://github.com/AlexanderDUYIFU-dev/Relay-POD/blob/main/docs/API.md">Tracking API</a></samp>
 
-I study Communication Engineering through Chongqing University of Posts and Telecommunications (CQUPT) and Brunel University of London. My final-year project explores multimodal emotion recognition. I’m curious about what models can learn from how we speak as well as what we say.
+I study Communication Engineering through Chongqing University of Posts and Telecommunications (CQUPT) and Brunel University of London. I’m curious about what models can learn from how we speak as well as what we say.
+
+- **[Edge-Sound-Lab](https://github.com/AlexanderDUYIFU-dev/Edge-Sound-Lab)** · How much can a 2,833-parameter CNN hear? Pump recordings, two-mic localization and CPU benchmarks.
+- **[Repo-Lens](https://github.com/AlexanderDUYIFU-dev/Repo-Lens)** · Ask about a GitHub project and trace the answer back to the exact issue, PR or commit.
+- **[Relay-POD](https://github.com/AlexanderDUYIFU-dev/Relay-POD)** · A shipment tracker that reconstructs a trip even when the delivery scan arrives first.
+
+<details>
+<summary><b>Current research &amp; engineering notes</b></summary>
 
 ## Current focus
 
@@ -17,10 +24,12 @@ I study Communication Engineering through Chongqing University of Posts and Tele
 - **Multimodal Emotion Recognition** · *In Progress*\
   I ran a small audio training experiment and verified that paired audio and video pass through the prototype. Training the visual classifier and evaluating the fused model are next.
 - **AI Agents** · *Exploring*\
-  I’m learning how agents use tools through Hugging Face learning materials.
+  I’m studying tool use with Hugging Face materials and testing how repository reports can stay tied to their sources.
 
 ## Engineering journey
 
 Communication Engineering → Speech & Audio → Multimodal AI → AI Systems Engineering
 
 I’m building my Python and PyTorch foundations through model evaluation, testing, and GPU workflows. I enjoy tracing a result back to the code, data, and settings that produced it.
+
+</details>
